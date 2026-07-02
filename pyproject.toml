@@ -1,0 +1,34 @@
+[project]
+name = "cqupt-ele"
+version = "0.1.0"
+description = "CQUPT dorm electricity query helper"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pycryptodome>=3.20.0",
+    "requests>=2.32.0",
+]
+
+[project.scripts]
+cqupt-ele = "cqupt_ele:main"
+cqupt-ele-menu = "menu:main"
+cqupt-ele-register-task = "register_windows_task:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["cqupt_ele", "menu", "register_windows_task"]
+
+[tool.setuptools.package-dir]
+"" = "scripts"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]

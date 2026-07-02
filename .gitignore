@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local credentials and query state
+login.json
+*.local.json
+work/*snapshot*.json
+%LOCALAPPDATA%/
+history.csv
+history.json
+daily-task.log
+run_daily_query.cmd
